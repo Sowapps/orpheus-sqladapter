@@ -445,7 +445,7 @@ abstract class AbstractSqlAdapter {
 	 *
 	 * @param string|null $name
 	 */
-	public static function make(string $name = null): AbstractSqlAdapter {
+	public static function make(?string $name = null): AbstractSqlAdapter {
 		$configs = static::listConfig();
 		if( !$name ) {
 			$name = self::DEFAULT_INSTANCE;
