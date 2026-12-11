@@ -18,6 +18,7 @@ use PDOStatement;
  * The main SQL Select Request class
  *
  * This class handles sql SELECT request to the DBMS server.
+ * @package orpheus-sqladapter
  */
 class SqlSelectRequest extends AbstractSqlRequest implements Iterator {
 	

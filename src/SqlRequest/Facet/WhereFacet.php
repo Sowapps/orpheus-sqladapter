@@ -12,6 +12,7 @@ use Orpheus\SqlRequest\SqlSelectRequest;
  * @method formatCondition(array|string $condition, string|null $operator, mixed $value, bool $escapeValue)
  * @method set(string $string, mixed $where)
  * @method sget(string $string, string|null $fields)
+ * @package orpheus-sqladapter
  */
 trait WhereFacet {
 	

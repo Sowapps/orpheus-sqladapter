@@ -9,6 +9,7 @@ use Exception;
 use Orpheus\SqlAdapter\Exception\SqlException;
 use PDOException;
 
+/** @package orpheus-sqladapter */
 abstract class PdoErrorAnalyzer {
 	
 	const CODE_UNKNOWN_DATABASE = 'unknownDatabase';

@@ -8,6 +8,7 @@ namespace Orpheus\Pdo;
 use Orpheus\SqlAdapter\Exception\SqlException;
 use Orpheus\SqlAdapter\AbstractSqlAdapter;
 
+/** @package orpheus-sqladapter */
 class PdoMySqlPermissionAnalyzer extends PdoPermissionAnalyzer {
 	
 	const OBJECT_ALL = '*';

@@ -12,6 +12,7 @@ use RuntimeException;
  * The SQL exception class
  *
  * This exception is thrown when an occurred caused by the SQL DBMS (or DBMS tools).
+ * @package orpheus-sqladapter
  */
 class SqlException extends RuntimeException {
 	

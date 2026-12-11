@@ -11,6 +11,7 @@ use Orpheus\SqlRequest\Facet\FieldListFacet;
  * The main SQL Insert Request class
  *
  * This class handles sql INSERT request to the DBMS server.
+ * @package orpheus-sqladapter
  */
 class SqlInsertRequest extends AbstractSqlRequest {
 	

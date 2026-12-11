@@ -8,6 +8,7 @@ namespace Orpheus\Pdo;
 use Orpheus\SqlAdapter\Exception\SqlException;
 use Orpheus\SqlAdapter\AbstractSqlAdapter;
 
+/** @package orpheus-sqladapter */
 abstract class PdoPermissionAnalyzer {
 	
 	public abstract function canDatabaseCreate();

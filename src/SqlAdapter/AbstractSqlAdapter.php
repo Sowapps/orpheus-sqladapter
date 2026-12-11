@@ -18,6 +18,7 @@ use PDOException;
  * The main SQL Adapter class
  *
  * This class is the mother sql adapter inherited for specific DBMS.
+ * @package orpheus-sqladapter
  */
 abstract class AbstractSqlAdapter {
 	

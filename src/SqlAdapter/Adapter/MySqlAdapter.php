@@ -13,6 +13,7 @@ use PDO;
  * The MYSQL Adapter class
  *
  * This class is the sql adapter for MySQL.
+ * @package orpheus-sqladapter
  */
 class MySqlAdapter extends AbstractSqlAdapter {
 	

@@ -9,6 +9,7 @@ namespace Orpheus\SqlRequest\Facet;
  * @method get(string $string, mixed $array = null)
  * @method set(string $string, mixed $where)
  * @method sget(string $string, string|null $fields)
+ * @package orpheus-sqladapter
  */
 trait FieldListFacet {
 	

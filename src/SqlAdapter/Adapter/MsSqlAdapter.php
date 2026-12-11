@@ -16,6 +16,7 @@ use PDO;
  *
  * Install method for debian:
  * http://atutility.com/2007/09/14/install-pdo-pdo_sqlite-pdo_dblib-pdo_mysql
+ * @package orpheus-sqladapter
  */
 class MsSqlAdapter extends AbstractSqlAdapter {
 	

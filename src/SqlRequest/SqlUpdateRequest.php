@@ -12,6 +12,7 @@ use Orpheus\SqlRequest\Facet\WhereFacet;
  * The main SQL Update Request class
  *
  * This class handles sql UPDATE request to the DBMS server.
+ * @package orpheus-sqladapter
  */
 class SqlUpdateRequest extends AbstractSqlRequest {
 	

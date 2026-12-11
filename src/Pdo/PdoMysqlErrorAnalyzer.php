@@ -8,6 +8,7 @@ namespace Orpheus\Pdo;
 use PDOException;
 use RuntimeException;
 
+/** @package orpheus-sqladapter */
 class PdoMysqlErrorAnalyzer extends PdoErrorAnalyzer {
 	
 	protected static array $codes = [

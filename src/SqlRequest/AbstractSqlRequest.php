@@ -14,6 +14,7 @@ use Orpheus\SqlAdapter\AbstractSqlAdapter;
  * The main SQL Request class
  *
  * This class handles sql request to the DBMS server.
+ * @package orpheus-sqladapter
  */
 abstract class AbstractSqlRequest {
 	
